@@ -2,7 +2,7 @@
   description = "Flutter + Android SDK Dev Shell with writable SDK, automatic licenses, NDK, cmdline-tools, emulator, and system image";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     flake-utils.url = "github:numtide/flake-utils";
     android-nixpkgs = {
       url = "github:tadfisher/android-nixpkgs/main";
@@ -246,11 +246,11 @@
             stdenv.cc.cc.lib
 
             # Qt 5 & 6 and X11 GUI dependencies
-            libsForQt5.qt5.qtbase
-            libsForQt5.qt5.qtsvg
-            libsForQt5.qt5.qtwayland
-            libsForQt5.qt5.qttools
-            libsForQt5.qt5.qtdeclarative
+            qt5.qtbase
+            qt5.qtsvg
+            qt5.qtwayland
+            qt5.qttools
+            qt5.qtdeclarative
             qt6.qt5compat
             libsForQt5.qt5ct
             qt6.qtbase
@@ -327,11 +327,11 @@
             pkgs.ncurses5
 
             # Qt 5/6 and X11 GUI dependencies
-            pkgs.libsForQt5.qt5.qtbase
-            pkgs.libsForQt5.qt5.qtsvg
-            pkgs.libsForQt5.qt5.qtwayland
-            pkgs.libsForQt5.qt5.qttools
-            pkgs.libsForQt5.qt5.qtdeclarative
+            pkgs.qt5.qtbase
+            pkgs.qt5.qtsvg
+            pkgs.qt5.qtwayland
+            pkgs.qt5.qttools
+            pkgs.qt5.qtdeclarative
             pkgs.qt6.qt5compat
             pkgs.libsForQt5.qt5ct
             pkgs.qt6.qtbase
@@ -597,3 +597,4 @@
       }).env;
     });
 }
+

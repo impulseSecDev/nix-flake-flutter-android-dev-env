@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795306007,
-        "narHash": "sha256-lMIlxccPGknOxY00RqyMsBF82ebILFKYpmNdT7kIOug=",
+        "lastModified": 1798512496,
+        "narHash": "sha256-4EoY3ilaU5kTX0l0YcDrvbNaPCSFfyyAQqKqujSbhXI=",
         "owner": "tadfisher",
         "repo": "android-nixpkgs",
-        "rev": "65b1e347089a7968458f865a189510a63e42032a",
+        "rev": "820468781c0d9aeb2dd8c61c99ace957606ecc16",
         "type": "github"
       },
       "original": {
@@ -82,16 +82,16 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795258312,
-        "narHash": "sha256-IEuDsf80ubivfpidbRsIm30HVo7PZIdZt1stRsbaY4Y=",
+        "lastModified": 1798433153,
+        "narHash": "sha256-QrYslaqZivGIsnmrhSal4Jb/S4zR0DQvNH4F2uDWxG0=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "94c3211b0ee8ba969a3f12eb4aff8ba0f72971dd",
+        "rev": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
